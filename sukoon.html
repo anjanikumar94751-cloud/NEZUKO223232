@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sorry, Kajal</title>
+  <style>
+    :root{ --bg1:#f7f7ff; --bg2:#ffe6ee; --text:#222; --muted:#6b6b6b; --accent:#e91e63; --card:#ffffff; --border:#f1d7e1 }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif; color:var(--text);
+         background:linear-gradient(135deg, var(--bg1), var(--bg2)); display:flex; align-items:center; justify-content:center; padding:20px}
+    .card{width:min(92%,760px); background:var(--card); border:1px solid var(--border); border-radius:20px; padding:28px 24px;
+          box-shadow:0 10px 30px rgba(0,0,0,.08); text-align:center}
+    h1{margin:0 0 .6rem; color:var(--accent); font-size:clamp(1.8rem,5vw,2.6rem)}
+    p{margin:.5rem 0; line-height:1.7; font-size:clamp(1rem,2.6vw,1.12rem)}
+    .shayari{margin:1rem auto; padding:14px 16px; max-width:40ch; font-style:italic; color:var(--muted);
+             background:#fff7fa; border:1px dashed var(--border); border-radius:14px}
+    .note{font-size:.92rem; color:#8a6b6b}
+    .divider{height:1px; background:linear-gradient(90deg, transparent, #ffd2e1, transparent); margin:14px 0}
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <h1>Sorry, Kajal ❤</h1>
+
+    <p>I'm really sorry if my words hurt you. You are very important to me. I miss playing and talking with you. Can we start again with a smile?</p>
+
+    <div class="divider"></div>
+
+    <p class="shayari">“Ruthna-manana dosti ka hissa hai,<br>tumhari hansi se hi mera din khilta hai.”</p>
+
+    <div class="divider"></div>
+
+    <p class="note">Here is a sweet song for you 🎶</p>
+
+    <audio controls style="width:100%; margin-top:10px">
+      <source src="kabhi-kabhi.mp3" type="audio/mpeg">
+      Your browser does not support the audio tag.
+    </audio>
+
+    <p class="note">(Put <code>kabhi-kabhi.mp3</code> in the same folder as this HTML file to play the song.)</p>
+  </main>
+</body>
+</html>
